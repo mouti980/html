@@ -1,0 +1,32 @@
+body{
+    background-color: brown;
+}
+
+h1{
+    background-color: aqua;
+    color: white;
+    text-align: center;
+}
+
+.div1{
+    background-color: bisque;
+}
+
+.div2{
+    width: 400px;
+    height: 300px;
+    background-color: white;
+    border-radius:10px;
+    display: flex;
+    justify-content: center;
+    flex-direction: column ;
+    align-items: center;
+}
+
+button{
+    background-color: black;
+    border-radius: 20px;
+    height: 30px;
+    border: none;
+    color: white;
+}
